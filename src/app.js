@@ -11,6 +11,7 @@ const hpp = require('hpp');
 
 const connectDB = require('./config/database');
 const errorHandler = require('./middleware/error');
+const winstonLogger = require('./config/logger');
 
 // Load env vars
 require('dotenv').config();
@@ -26,6 +27,16 @@ const app = express();
 
 // Body parser
 app.use(express.json());
+
+// Request logging middleware
+app.use((req, res, next) => {
+  const start = Date.now();
+  res.on('finish', () => {
+    const duration = Date.now() - start;
+    winstonLogger.info(`${req.method} ${req.originalUrl} - ${res.statusCode} - ${duration}ms - IP: ${req.ip}`);
+  });
+  next();
+});
 
 // Cookie parser
 app.use(cookieParser());
@@ -65,7 +76,7 @@ app.use(cors());
 app.use(express.static(path.join(__dirname, '../public')));
 
 // Mount routers
-app.use('/', indexRouter);
+app.use('/api/common', indexRouter);
 app.use('/api/auth', authRouter);
 app.use('/api/users', usersRouter);
 

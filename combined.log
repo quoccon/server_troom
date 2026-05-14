@@ -1,0 +1,10 @@
+{"level":"info","message":"GET /api/common - 200 - 4ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T15:33:24.301Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 243ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T15:36:28.368Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 175ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:05:27.444Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 205ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:07:10.824Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 226ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:09:43.524Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 209ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:12:15.651Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 190ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:15:23.831Z"}
+{"level":"info","message":"POST /api/auth/register - 409 - 71ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:16:42.729Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 177ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:16:53.971Z"}
+{"level":"info","message":"POST /api/auth/register - 201 - 282ms - IP: ::1","service":"user-service","timestamp":"2026-04-29T16:21:04.003Z"}
